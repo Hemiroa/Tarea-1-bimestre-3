@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos de programación</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<body>
+  <h2>ParImpar</h2>
+  <input type="number" id="numero" placeholder="Ingresa un número">
+  <button onclick="verificarParidad()">Validar</button>
+  <p id="resultado"></p>
+
+  <script>
+    function verificarParidad() {
+      
+      const num = document.getElementById('numero').value;
+      let resultado = "";
+
+      
+      if (num === "") {
+        resultado = "ingresa un número";
+      } else if (num % 2 === 0) {
+        resultado = num + " es par";
+      } else {
+        resultado = num + " es impar";
+      }
+
+      
+      document.getElementById('resultado').innerText = resultado;
+    }
+  </script>
+</body>
+</html>
+
+</body>
+</html>

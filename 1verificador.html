@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retos de programación</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Verificador de Números</title>
+</head>
+<body>
+
+    <h3>1. Verificador</h3>
+    <input type="number" id="numeroInput" placeholder="Ingresa un número">
+    <button onclick="verificarNumero()">Verificar</button>
+    <p id="resultado"></p>
+
+    <script>
+        function verificarNumero() {
+            
+            let num = document.getElementById("numeroInput").value;
+            let resultado = document.getElementById("resultado");
+
+           
+            if (num === "") {
+                resultado.innerHTML = "ingresa un número.";
+                return;
+            }
+
+            
+            num = parseFloat(num);
+
+           
+            if (num > 0) {
+                resultado.innerHTML = "El número " + num + " es Positivo.";
+            } else if (num < 0) {
+                resultado.innerHTML = "El número " + num + " es Negativo.";
+            } else {
+                resultado.innerHTML = "El número es Cero.";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
+    
+</body>
+</html>
